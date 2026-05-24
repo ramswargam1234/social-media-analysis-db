@@ -1,0 +1,6 @@
+# Database configuration
+# Edit these values to match your MySQL setup
+host=localhost
+user=root
+password=
+database=social_media_analysis
